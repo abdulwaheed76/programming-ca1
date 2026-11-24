@@ -1,0 +1,14 @@
+/Users/abdulwaheed/Documents/Masters/APT/CA1/code/HospitalManagementSystem/HospitalManagement/bin/Debug/net10.0/HospitalManagement
+/Users/abdulwaheed/Documents/Masters/APT/CA1/code/HospitalManagementSystem/HospitalManagement/bin/Debug/net10.0/HospitalManagement.deps.json
+/Users/abdulwaheed/Documents/Masters/APT/CA1/code/HospitalManagementSystem/HospitalManagement/bin/Debug/net10.0/HospitalManagement.runtimeconfig.json
+/Users/abdulwaheed/Documents/Masters/APT/CA1/code/HospitalManagementSystem/HospitalManagement/bin/Debug/net10.0/HospitalManagement.dll
+/Users/abdulwaheed/Documents/Masters/APT/CA1/code/HospitalManagementSystem/HospitalManagement/bin/Debug/net10.0/HospitalManagement.pdb
+/Users/abdulwaheed/Documents/Masters/APT/CA1/code/HospitalManagementSystem/HospitalManagement/obj/Debug/net10.0/HospitalManagement.GeneratedMSBuildEditorConfig.editorconfig
+/Users/abdulwaheed/Documents/Masters/APT/CA1/code/HospitalManagementSystem/HospitalManagement/obj/Debug/net10.0/HospitalManagement.AssemblyInfoInputs.cache
+/Users/abdulwaheed/Documents/Masters/APT/CA1/code/HospitalManagementSystem/HospitalManagement/obj/Debug/net10.0/HospitalManagement.AssemblyInfo.cs
+/Users/abdulwaheed/Documents/Masters/APT/CA1/code/HospitalManagementSystem/HospitalManagement/obj/Debug/net10.0/HospitalManagement.csproj.CoreCompileInputs.cache
+/Users/abdulwaheed/Documents/Masters/APT/CA1/code/HospitalManagementSystem/HospitalManagement/obj/Debug/net10.0/HospitalManagement.dll
+/Users/abdulwaheed/Documents/Masters/APT/CA1/code/HospitalManagementSystem/HospitalManagement/obj/Debug/net10.0/refint/HospitalManagement.dll
+/Users/abdulwaheed/Documents/Masters/APT/CA1/code/HospitalManagementSystem/HospitalManagement/obj/Debug/net10.0/HospitalManagement.pdb
+/Users/abdulwaheed/Documents/Masters/APT/CA1/code/HospitalManagementSystem/HospitalManagement/obj/Debug/net10.0/HospitalManagement.genruntimeconfig.cache
+/Users/abdulwaheed/Documents/Masters/APT/CA1/code/HospitalManagementSystem/HospitalManagement/obj/Debug/net10.0/ref/HospitalManagement.dll
